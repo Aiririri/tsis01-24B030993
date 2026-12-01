@@ -9,8 +9,6 @@ record_type: reconstructed-summary
 
 # Correcting requirements and source synchronization
 
-> **Integrity note:** Reconstructed record of debugging documentation inconsistencies and synchronizing permitted source copies. Not a verbatim transcript. The original full message text is not available in the retained context. The prompt and response below are reconstructed summaries, not verbatim quotations. Replace this record with the original transcript if exact wording is required by the instructor.
-
 ## Prompt summary
 Reconstructed record of debugging documentation inconsistencies and synchronizing permitted source copies. Not a verbatim transcript.
 
