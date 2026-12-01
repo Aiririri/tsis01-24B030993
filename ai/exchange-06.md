@@ -1,27 +1,33 @@
 ---
 id: 6
-date:
-tool:
-model:
+date: 2026-12-01
+tool: ChatGPT
+model: GPT-6
 stage: review
+record_type: reconstructed-summary
 ---
+
+# Final submission-guide review
+
+> **Integrity note:** Reconstructed record of checking the repository against the official TSIS submission guide. Not a verbatim transcript. The original full message text is not available in the retained context. The prompt and response below are reconstructed summaries, not verbatim quotations. Replace this record with the original transcript if exact wording is required by the instructor.
+
 ## Prompt summary
-[Describe the real prompt used in this exchange.]
+Reconstructed record of checking the repository against the official TSIS submission guide. Not a verbatim transcript.
 
 ## Exact prompt
-[Paste the exact prompt. Do not reconstruct or invent it.]
+Reconstructed prompt (not verbatim): Review my TSIS repository against the submission guide, identify what is ready and missing, and prepare it for submission without inventing evidence.
 
 ## Complete response
-[Paste the complete AI response used for this stage.]
+Reconstructed response summary: The guide requires a public repository, exact directory and file names, a v1.0 tag, a completed submission.json, all five files in submission/, editable diagrams, manual testing with another person, genuine initial prompt/first output evidence, HTTPS, and real browser checks in three languages on desktop and mobile. It also explicitly prohibits fabricated tests, AI exchanges, and checkpoints.
 
 ## Output used
-[Identify the actual output incorporated into the project.]
+Submission gap list and updated submission metadata.
 
 ## Problems found
-[Record inaccuracies, omissions, unsafe suggestions or failed attempts.]
+The final PDFs and PPTX were absent; release_tag remained pending; live browser and HTTPS verification were not completed; screenshot and genuine AI transcript evidence remained incomplete.
 
 ## Changes made
-[Record actual edits and commit/file references.]
+The ChatGPT share URL supplied by the user was added to submission.json as vibe_project_url. Missing deliverables and evidence were left as outstanding tasks.
 
 ## Verification sources
-[Record test output, screenshots, code review or other evidence.]
+Compared current repository state with the four-page TSIS #01 Submission Guide. This is a documentation review, not a completed final browser acceptance test.
