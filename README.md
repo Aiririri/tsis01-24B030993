@@ -33,8 +33,6 @@ Open `index.html` in a modern browser, or run `python -m http.server 8000` and o
 - `ai/` — AI interaction records
 - `submission/` — hand-in artifacts and demo/source notes
 
-## Submission notes
-Test results and evidence must reflect checks actually performed. Planned tests are not reported as passed. AI exchange records must contain the real prompts and responses used. The release tag should be created after final verification.
 
 ## License
 No open-source license has been granted for the original project source. See [LICENSES.md](LICENSES.md) for third-party material notes.
