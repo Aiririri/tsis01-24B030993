@@ -14,7 +14,7 @@ Aruskin.ai:
 https://aruskin.com
 
 AI tool: ChatGPT
-AI project/share URL: not supplied.
+
 
 Release tag: pending final release verification
 Final commit: record the actual commit used for the submitted release
