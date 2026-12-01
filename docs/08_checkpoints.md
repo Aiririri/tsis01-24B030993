@@ -1,18 +1,13 @@
-# Teacher supervision checkpoints
+# Supervision checkpoints
 
-**Student:** Amir Baiguzhinov  
-**Student ID:** 24B030993  
-**Group:** Thursday 17:00
+Student: Amir Baiguzhinov | Student ID: 24B030993 | Group: Thursday 17:00
 
-The assignment defines five supervision checkpoints. This file records their status without inventing meetings, approvals or feedback.
-
-| Checkpoint | Required focus | Evidence / status |
+| Checkpoint | Focus | Status / evidence |
 |---|---|---|
-| #01 — Requirements approval | Scope, public/private content, user stories, acceptance criteria and backlog | Not yet evidenced. Add date, supervisor feedback and resulting changes after the checkpoint. |
-| #02 — Design approval | Sitemap, wireframes, UML, architecture and multilingual plan | Not yet evidenced. |
-| #03 — Prototype review | First deployed or local version, repository structure and identified risks | A portfolio implementation exists in the working repository; formal supervision evidence is not yet supplied. |
-| #04 — Quality review | Traceability, executed tests, defects, agentic review and corrections | Not yet evidenced. |
-| #05 — Launch review | Public URL, final evidence, reflection and short demonstration | Not yet evidenced. |
+| #01 | Requirements, audience, scope, risks and backlog | Evidence not supplied; add actual date, feedback and decisions |
+| #02 | Design, sitemap, architecture and decisions | Evidence not supplied |
+| #03 | Prototype and repository review | Portfolio exists in working repository; formal supervision evidence not supplied |
+| #04 | Testing, quality, security and AI review | Execution evidence not supplied |
+| #05 | Launch and final submission | Pending public URL, release and final artifacts |
 
-## Recording rule
-For each actual checkpoint, record the date, attendees/role (no unnecessary personal data), questions asked, feedback received, decisions, actions and links to changed files/commits. Never mark a checkpoint approved without real confirmation.
+For each actual meeting, record date, supervisor feedback, decisions, actions and relevant commit/document links. Do not invent attendance, approval or feedback.
