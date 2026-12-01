@@ -1,14 +1,15 @@
-TSIS #01 — Source and repository links
+TSIS #01 — Source links
 
 Student: Amir Baiguzhinov
 Student ID: 24B030993
 Group: Thursday 17:00
 
-Working GitHub repository:
+Working repository:
 https://github.com/Aiririri/amir-baiguzhinov-portfolio
 
-Vibe coding platform:
-Not yet provided. Add the actual platform name and project URL if one was used. Do not invent a platform link.
+Required course-template repository:
+https://github.com/<owner>/tsis01-24B030993
+STATUS: Not yet created. Replace placeholder with actual URL after creating it from the official course template.
 
-IMPORTANT:
-The submission guide requires a public repository named tsis01-24B030993 created from the course template. The working repository above does not yet meet that naming/template requirement. Update this file after the compliant repository has been created and the source has been transferred.
+Vibe coding platform and project URL:
+Not supplied. Enter the actual platform and project URL if used; do not invent.
