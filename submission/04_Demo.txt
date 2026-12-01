@@ -1,0 +1,28 @@
+TSIS #01 — Demo
+
+Student: Amir Baiguzhinov
+Student ID: 24B030993
+Group: Thursday 17:00
+
+Public HTTPS site:
+https://
+STATUS: Replace with confirmed public InfinityFree HTTPS URL.
+
+Working repository:
+https://github.com/Aiririri/amir-baiguzhinov-portfolio
+STATUS: Course-required repository name/template still pending.
+
+Release tag: v1.0 (create only after release verification)
+Final commit: pending
+Demo date and browser/device: pending
+
+Demo path:
+1. Open home and identify portfolio owner.
+2. Navigate to About and review languages.
+3. Switch KK, RU and EN and confirm page text and document language.
+4. Review Education, Experience and Projects.
+5. Open Aruskin.ai external link.
+6. Use mobile menu and verify keyboard behavior.
+7. Review Interests and professional links.
+
+Known limitations: public URL and deployment evidence pending; course-template repository pending; test execution and external user feedback pending.
