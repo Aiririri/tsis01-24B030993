@@ -2,10 +2,10 @@
   "student_id": "24B030993",
   "full_name": "Amir Baiguzhinov",
   "group": "Thursday 17:00",
-  "site_url": "https://",
+  "site_url": "https://amir-portfolio.great-site.net",
   "repo_url": "https://github.com/Aiririri/amir-baiguzhinov-portfolio",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "ChatGPT",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -14,11 +14,11 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "This working repository is not named tsis01-24B030993 and has not been created from the official course template.",
-    "The public HTTPS website URL is not yet confirmed.",
-    "The vibe coding platform and project URL have not been supplied.",
-    "Test cases are not yet executed; actual, result, date and evidence fields remain blank until real execution.",
-    "Teacher checkpoints and external participant testing require genuine records.",
-    "Final PDF report, AI evidence PDF and PowerPoint presentation have not yet been generated."
+    "The repository is currently named amir-baiguzhinov-portfolio; the course guide requests tsis01-24B030993. No official course template was provided.",
+    "The live website URL was supplied by the student but the current deployed content has not yet been verified against the repository version.",
+    "The ChatGPT project/share URL for AI evidence has not been supplied; exact prompts and complete responses must be documented from actual exchanges.",
+    "Automated and manual test cases are documented but execution results and evidence must be collected before marking them PASS or FAIL.",
+    "Teacher supervision checkpoints and external participant testing require genuine records.",
+    "Final PDF report, AI evidence PDF and PowerPoint presentation are not yet generated."
   ]
 }
