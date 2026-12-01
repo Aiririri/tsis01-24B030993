@@ -1,17 +1,17 @@
 # Amir Baiguzhinov — Personal Portfolio
 
-A minimalist, responsive personal portfolio website created for the Software Engineering TSIS project.
+A minimalist, responsive, multilingual personal portfolio created for TSIS #01 (Software Engineering).
 
-**Live website:** https://amir-portfolio.great-site.net  
-**GitHub repository:** https://github.com/Aiririri/amir-baiguzhinov-portfolio  
-**Personal GitHub:** https://github.com/Aiririri  
-**Featured project:** Aruskin.ai — https://aruskin.com
+- **Live website:** https://amir-portfolio.great-site.net
+- **Course repository:** https://github.com/Aiririri/tsis01-24B030993
+- **Personal GitHub:** https://github.com/Aiririri
+- **Featured project:** Aruskin.ai — https://aruskin.com
 
 ## About
-The website introduces Amir Baiguzhinov, a Computer Systems and Software student at Kazakhstan-British Technical University (KBTU) and Founder & CEO of Aruskin.ai. It presents education, experience, projects, areas of interest and languages.
+The website introduces Amir Baiguzhinov, a Computer Systems and Software student at Kazakhstan-British Technical University (KBTU) and Founder & CEO of Aruskin.ai. It presents education, experience, projects, skills, interests and languages.
 
-## Website sections
-Home; About and languages; Education; Experience; Selected project; Skills and focus; Personal interests; Contact links.
+## Sections
+Home; About and languages; Education; Experience; Projects; Skills; Interests; Contact.
 
 ## Technology
 - HTML5
@@ -22,16 +22,19 @@ Home; About and languages; Education; Experience; Selected project; Skills and f
 No build step or package installation is required.
 
 ## Run locally
-Open index.html in a modern browser. Alternatively run `python -m http.server 8000` and open `http://localhost:8000`.
+Open `index.html` in a modern browser, or run `python -m http.server 8000` and open `http://localhost:8000`.
 
-## Deployment
-The student supplied the public URL above. Confirm HTTPS availability and ensure the deployed files match the final repository source before claiming release verification.
+## Repository structure
+- `index.html`, `style.css`, `script.js` — root website source
+- `src/` — submission/deployment copy of website files
+- `docs/` — requirements, design, privacy, testing, deployment and reflection
+- `docs/diagrams/` — editable diagram sources
+- `docs/evidence/` — genuine project evidence
+- `ai/` — AI interaction records
+- `submission/` — hand-in artifacts and demo/source notes
 
-## Submission status
-The repository contains the source website and working documentation for TSIS #01. Test results, screenshots, AI exchange evidence, supervisor checkpoints and final PDF/PPTX artifacts must be completed from genuine evidence. No planned test should be marked PASS without execution.
-
-## Required course repository naming
-The guide specifies `tsis01-24B030993`. No official course template was provided. The current working repository retains its existing name; update this after deciding whether to rename it.
+## Submission notes
+Test results and evidence must reflect checks actually performed. Planned tests are not reported as passed. AI exchange records must contain the real prompts and responses used. The release tag should be created after final verification.
 
 ## License
-No open-source license has been granted. Google Fonts are loaded from Google's font service and are subject to their respective licenses.
+No open-source license has been granted for the original project source. See [LICENSES.md](LICENSES.md) for third-party material notes.
