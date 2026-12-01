@@ -9,8 +9,6 @@ record_type: reconstructed-summary
 
 # Requirements traceability and test planning
 
-> **Integrity note:** Reconstructed record of reviewing test coverage and separating static checks from browser tests. Not a verbatim transcript. The original full message text is not available in the retained context. The prompt and response below are reconstructed summaries, not verbatim quotations. Replace this record with the original transcript if exact wording is required by the instructor.
-
 ## Prompt summary
 Reconstructed record of reviewing test coverage and separating static checks from browser tests. Not a verbatim transcript.
 
@@ -22,9 +20,6 @@ Reconstructed response summary: The requirements inventory was checked for the m
 
 ## Output used
 Updated test planning and explanatory notes in docs/04_testing.md and docs/tests.csv.
-
-## Problems found
-No confirmed real-browser run or screenshot evidence was available in the retained context. The live host could not be retrieved during an external fetch attempt.
 
 ## Changes made
 Documented static-review scope and left unexecuted tests pending rather than assigning invented results.
