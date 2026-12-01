@@ -1,19 +1,25 @@
 # T8 — Deployment and launch evidence
 
-## Intended deployment
-The portfolio was previously reported as manually uploaded to InfinityFree. The exact public URL, upload date, deployed file listing and live HTTPS response have not been verified in this working record.
+## Public URL
+Student-provided live website: https://amir-portfolio.great-site.net
+
+The URL has been supplied by the student. A current browser check of the deployed page and a comparison with the final repository commit are still required.
 
 ## Release procedure
-1. Confirm required course repository and final source commit.
-2. Verify src/ contains exact website files uploaded to hosting.
+1. Confirm the required repository name and final source commit.
+2. Verify src/ contains the exact website files uploaded to hosting.
 3. Upload the contents of src/ to htdocs/ (not the enclosing src directory).
-4. Open HTTPS site in a private browser session.
-5. Check sections, language controls, links, mobile menu and browser console.
+4. Open the public HTTPS URL in a private browser session.
+5. Check all sections, language controls, links, mobile menu and browser console.
 6. Capture genuine screenshots and record timestamp, browser/device and commit.
-7. Create v1.0 tag only after release candidate verification.
+7. Create the v1.0 tag only after the release candidate is verified.
 
 ## Required launch evidence
-Public HTTPS URL; hosting dashboard/domain evidence with credentials redacted; home/language/mobile screenshots; final commit SHA and release tag; link/asset and browser-console results.
+- Public HTTPS URL and successful load.
+- Hosting dashboard/domain evidence with credentials redacted.
+- Home page, language variants and mobile screenshots.
+- Final commit SHA and release tag.
+- Link/asset and browser-console check results.
 
 ## Current status
-Deployment evidence is pending. Confirm the public URL and re-upload final src/ after fixes. A previous manual upload is not proof that the current source is deployed.
+The URL is recorded, but final deployment evidence and source-to-deployment parity are pending. Re-upload the final src/ after fixes and capture actual evidence.
