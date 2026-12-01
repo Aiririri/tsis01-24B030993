@@ -4,7 +4,7 @@
   "group": "Thu, 14-17",
   "site_url": "https://amir-portfolio.great-site.net",
   "repo_url": "https://github.com/Aiririri/tsis01-24B030993",
-  "release_tag": "v1.0",
+  "release_tag": "pending",
   "vibe_platform": "ChatGPT",
   "vibe_project_url": "",
   "languages": [
@@ -14,11 +14,13 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "The live website URL was supplied by the student but the current deployed content has not yet been verified against the repository version.",
-    "The ChatGPT project/share URL for AI evidence has not been supplied; exact prompts and complete responses must be documented from actual exchanges.",
-    "Automated and manual test cases are documented but execution results and evidence must be collected before marking them PASS or FAIL.",
-    "Teacher supervision checkpoints and external participant testing require genuine records.",
-    "Final PDF report, AI evidence PDF and PowerPoint presentation are not yet generated.",
-    "Browser-based and live-deployment tests remain unexecuted; source-level checks are recorded separately."
+    "Live deployment has not yet been checked against the final repository source.",
+    "The ChatGPT share/project URL was not supplied.",
+    "Browser interaction, responsive viewport, keyboard-only and external-link tests remain pending.",
+    "The school profile subtitle requires owner confirmation.",
+    "Actual AI exchange records and genuine evidence screenshots must be added.",
+    "Supervision checkpoint records require real meeting details.",
+    "Final report PDF, AI evidence PDF and presentation are not yet generated.",
+    "Release tag must be created after final verification."
   ]
 }
