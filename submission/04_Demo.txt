@@ -2,15 +2,15 @@ TSIS #01 — Demo
 
 Student: Amir Baiguzhinov
 Student ID: 24B030993
-Group: Thursday 17:00
+Group: Thu, 14-17
 
 Public website:
 https://amir-portfolio.great-site.net
 The URL was supplied by the student. Verify that the deployed version matches the final repository commit before release.
 
 Working repository:
-https://github.com/Aiririri/amir-baiguzhinov-portfolio
-The guide requests the repository name tsis01-24B030993; no course template was provided.
+https://github.com/Aiririri/tsis01-24B030993
+Repository name: tsis01-24B030993.
 
 Aruskin.ai project:
 https://aruskin.com
