@@ -22,7 +22,7 @@ AC-02,AC,US-02,"Given the home page, When I select RU, Then all translated page 
 US-03,US,FR-02,As a visitor I want to navigate to each section so I can find information quickly,high,1
 AC-03,AC,US-03,"Given the page, When I activate each main navigation link, Then the matching section is reached",high,1
 US-04,US,FR-08,As a mobile visitor I want to open and close the menu so I can navigate on a phone,high,1
-AC-04,AC-04,"Given a narrow viewport, When I open the menu and choose a section, Then navigation works and the menu closes",high,1
+AC-04,US-04,"Given a narrow viewport, When I open the menu and choose a section, Then navigation works and the menu closes",high,1
 US-05,US,FR-04,As a visitor I want to review education so I can understand the owner's background,medium,2
 AC-05,AC,US-05,"Given the Education section, When I review its entries, Then the university and previous school details match owner-approved facts",medium,2
 US-06,US,FR-06,As a visitor I want to open the featured project so I can explore it,medium,2
