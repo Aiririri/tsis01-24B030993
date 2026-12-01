@@ -5,7 +5,7 @@
 |---|---|---|---|
 | Name and biography | Home/About | Public, owner-approved | Verify exact spelling |
 | University and programme | Education | Public, owner-approved | Check programme translation |
-| Previous school | Education | Public, owner-approved | Confirm public display |
+| Previous school and profile subjects | Education | Public, owner-approved | Show ХБН programme separately from МЭСК profile subjects |
 | Languages | About | Public, self-reported | Preserve self-reported wording |
 | Aruskin.ai project | Experience/Projects | Public, owner-approved | Keep portfolio separate from product |
 | Skills and interests | Skills/Interests | Public, owner-provided | Avoid unsupported claims |
