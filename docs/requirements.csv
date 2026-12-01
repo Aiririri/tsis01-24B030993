@@ -1,0 +1,27 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can read the portfolio home page and identify its owner,high,1
+FR-02,FR,,Visitor can navigate to all main portfolio sections,high,1
+FR-03,FR,,Visitor can switch between Kazakh Russian and English,high,1
+FR-04,FR,,Visitor can review the owner's education,high,1
+FR-05,FR,,Visitor can review experience and featured projects,high,1
+FR-06,FR,,Visitor can open professional and project links,high,1
+FR-07,FR,,Visitor can review interests and language proficiency,medium,1
+FR-08,FR,,Visitor can use the mobile navigation on narrow screens,high,1
+NFR-01,NFR,,The page shall adapt to mobile tablet and desktop widths without unintended horizontal overflow,high,1
+NFR-02,NFR,,The site shall use semantic landmarks and meaningful accessible names,high,1
+NFR-03,NFR,,Interactive controls shall be keyboard operable with visible focus,high,1
+NFR-04,NFR,,The public site shall use HTTPS at release,high,2
+NFR-05,NFR,,The repository shall not expose secrets or unnecessary private personal data,high,2
+NFR-06,NFR,,Essential content shall be consistent across all three supported languages,high,2
+US-01,US,FR-03,As a visitor I want to read the site in Kazakh so I can understand the portfolio,high,1
+AC-01,AC,US-01,"Given the home page, When I select KZ, Then all translated page text and document language are Kazakh",high,1
+US-02,US,FR-03,As a visitor I want to read the site in Russian so I can understand the portfolio,high,1
+AC-02,AC,US-02,"Given the home page, When I select RU, Then all translated page text and document language are Russian",high,1
+US-03,US,FR-02,As a visitor I want to navigate to each section so I can find information quickly,high,1
+AC-03,AC,US-03,"Given the page, When I activate each main navigation link, Then the matching section is reached",high,1
+US-04,US,FR-08,As a mobile visitor I want to open and close the menu so I can navigate on a phone,high,1
+AC-04,AC,US-04,"Given a narrow viewport, When I open the menu and choose a section, Then navigation works and the menu closes",high,1
+US-05,US,FR-04,As a visitor I want to review education so I can understand the owner's background,medium,2
+AC-05,AC,US-05,"Given the Education section, When I review its entries, Then the university and previous school details match owner-approved facts",medium,2
+US-06,US,FR-06,As a visitor I want to open the featured project so I can explore it,medium,2
+AC-06,AC,US-06,"Given the Projects section, When I activate the Aruskin.ai link, Then the correct external destination opens safely",medium,2
