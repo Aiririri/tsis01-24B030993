@@ -1,0 +1,23 @@
+{
+  "student_id": "24B030993",
+  "full_name": "Amir Baiguzhinov",
+  "group": "Thursday 17:00",
+  "site_url": "https://",
+  "repo_url": "https://github.com/Aiririri/amir-baiguzhinov-portfolio",
+  "release_tag": "v1.0",
+  "vibe_platform": "",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "Repository must be named tsis01-24B030993 and created from the course template; current working repository has a different name.",
+    "Public HTTPS website URL must be confirmed and entered before submission.",
+    "Vibe coding platform and project URL have not been supplied.",
+    "Teacher supervision checkpoints and manual testing by another person must be recorded only after they occur.",
+    "Automated and manual test evidence has not yet been collected."
+  ]
+}
