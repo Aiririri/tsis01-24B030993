@@ -1,27 +1,33 @@
 ---
 id: 3
-date:
-tool:
-model:
+date: 2026-12-01
+tool: ChatGPT
+model: GPT-6
 stage: testing
+record_type: reconstructed-summary
 ---
+
+# Requirements traceability and test planning
+
+> **Integrity note:** Reconstructed record of reviewing test coverage and separating static checks from browser tests. Not a verbatim transcript. The original full message text is not available in the retained context. The prompt and response below are reconstructed summaries, not verbatim quotations. Replace this record with the original transcript if exact wording is required by the instructor.
+
 ## Prompt summary
-[Describe the real prompt used in this exchange.]
+Reconstructed record of reviewing test coverage and separating static checks from browser tests. Not a verbatim transcript.
 
 ## Exact prompt
-[Paste the exact prompt. Do not reconstruct or invent it.]
+Reconstructed prompt (not verbatim): Check the TSIS requirements and test table, identify missing coverage, and do not mark tests as passed unless they were actually run.
 
 ## Complete response
-[Paste the complete AI response used for this stage.]
+Reconstructed response summary: The requirements inventory was checked for the minimum FR/NFR/US counts, acceptance criteria, and iterations. The test inventory was reviewed for the minimum number of tests and AC traceability. Static source observations were distinguished from live browser checks; pending browser, mobile, keyboard, and deployment checks were not represented as executed.
 
 ## Output used
-[Identify the actual output incorporated into the project.]
+Updated test planning and explanatory notes in docs/04_testing.md and docs/tests.csv.
 
 ## Problems found
-[Record inaccuracies, omissions, unsafe suggestions or failed attempts.]
+No confirmed real-browser run or screenshot evidence was available in the retained context. The live host could not be retrieved during an external fetch attempt.
 
 ## Changes made
-[Record actual edits and commit/file references.]
+Documented static-review scope and left unexecuted tests pending rather than assigning invented results.
 
 ## Verification sources
-[Record test output, screenshots, code review or other evidence.]
+Static audit in retained project context found 16 test rows; test statuses were limited to checks with supporting evidence.
