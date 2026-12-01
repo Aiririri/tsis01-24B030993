@@ -2,16 +2,16 @@ TSIS #01 — Source links
 
 Student: Amir Baiguzhinov
 Student ID: 24B030993
-Group: Thursday 17:00
+Group: Thu, 14-17
 
 Live website:
 https://amir-portfolio.great-site.net
 
-Working GitHub repository:
-https://github.com/Aiririri/amir-baiguzhinov-portfolio
+Course GitHub repository:
+https://github.com/Aiririri/tsis01-24B030993
 
-Repository naming:
-The course guide specifies tsis01-24B030993. No official course template was provided. This repository currently retains its existing name; rename or create a new repository only after confirming the preferred approach.
+Personal GitHub:
+https://github.com/Aiririri
 
 Aruskin.ai project:
 https://aruskin.com
@@ -20,4 +20,4 @@ Vibe coding platform:
 ChatGPT
 
 Vibe project URL:
-Not supplied. Add a ChatGPT share/project URL only if one exists and is appropriate to share. Do not invent one.
+Not supplied. Add a ChatGPT share/project URL only if a real share link exists and is appropriate to share.
