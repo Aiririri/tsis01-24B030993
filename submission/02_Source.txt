@@ -19,5 +19,3 @@ https://aruskin.com
 Vibe coding platform:
 ChatGPT
 
-Vibe project URL:
-Not supplied. Add a ChatGPT share/project URL only if a real share link exists and is appropriate to share.
