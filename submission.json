@@ -3,7 +3,7 @@
   "full_name": "Amir Baiguzhinov",
   "group": "Thursday 17:00",
   "site_url": "https://amir-portfolio.great-site.net",
-  "repo_url": "https://github.com/Aiririri/amir-baiguzhinov-portfolio",
+  "repo_url": "https://github.com/Aiririri/tsis01-24B030993",
   "release_tag": "v1.0",
   "vibe_platform": "ChatGPT",
   "vibe_project_url": "",
@@ -14,11 +14,11 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "The repository is currently named amir-baiguzhinov-portfolio; the course guide requests tsis01-24B030993. No official course template was provided.",
     "The live website URL was supplied by the student but the current deployed content has not yet been verified against the repository version.",
     "The ChatGPT project/share URL for AI evidence has not been supplied; exact prompts and complete responses must be documented from actual exchanges.",
     "Automated and manual test cases are documented but execution results and evidence must be collected before marking them PASS or FAIL.",
     "Teacher supervision checkpoints and external participant testing require genuine records.",
-    "Final PDF report, AI evidence PDF and PowerPoint presentation are not yet generated."
+    "Final PDF report, AI evidence PDF and PowerPoint presentation are not yet generated.",
+    "Browser-based and live-deployment tests remain unexecuted; source-level checks are recorded separately."
   ]
 }
