@@ -17,7 +17,7 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="wordmark" href="#home" aria-label="Amir Baiguzhinov, home">AB<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+      <button class="menu-toggle" data-testid="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
         <span></span><span></span>
       </button>
       <nav class="nav" id="primary-nav" aria-label="Main navigation">
@@ -29,12 +29,12 @@
         <a class="nav-contact" href="#contact" data-i18n="navContact">Get in touch <span aria-hidden="true">↗</span></a>
         
       </nav>
-      <div class="language-switch language-switch-header" role="group" aria-label="Choose language"><button type="button" data-lang="kk" aria-pressed="false">KZ</button><button type="button" data-lang="ru" aria-pressed="false">RU</button><button type="button" data-lang="en" aria-pressed="true">EN</button></div>
+      <div class="language-switch language-switch-header" role="group" aria-label="Choose language"><button type="button" data-lang="kk" data-testid="language-kk" aria-pressed="false">KZ</button><button type="button" data-lang="ru" data-testid="language-ru" aria-pressed="false">RU</button><button type="button" data-lang="en" data-testid="language-en" aria-pressed="true">EN</button></div>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero section" id="home">
+  <main id="main" data-testid="main-content">
+    <section class="hero section" id="home" data-section="home">
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow"><span class="status-dot"></span> PERSONAL PORTFOLIO · 2026</p>
@@ -65,7 +65,7 @@
       </div>
     </section>
 
-    <section class="section" id="about">
+    <section class="section" id="about" data-section="about">
       <div class="container two-column">
         <div class="section-heading">
           <p class="eyebrow">01 — ABOUT</p>
@@ -85,7 +85,7 @@
       </div>
     </section>
 
-    <section class="section section-muted" id="education">
+    <section class="section section-muted" id="education" data-section="education">
       <div class="container">
         <div class="section-heading heading-row">
           <div><p class="eyebrow">02 — EDUCATION</p><h2>Learning is<br><em>ongoing.</em></h2></div>
@@ -114,7 +114,7 @@
       </div>
     </section>
 
-    <section class="section" id="experience">
+    <section class="section" id="experience" data-section="experience">
       <div class="container two-column">
         <div class="section-heading">
           <p class="eyebrow">03 — EXPERIENCE</p>
@@ -126,14 +126,14 @@
             <h3>Aruskin.ai</h3>
             <p class="role">Founder &amp; CEO</p>
             <p>Building an AI-powered skincare platform focused on personalized skincare guidance and product discovery. The project brings together technology, user needs, and the beauty industry.</p>
-            <a class="inline-link" href="https://aruskin.com/" target="_blank" rel="noreferrer">Visit Aruskin.ai <span aria-hidden="true">↗</span></a>
+            <a class="inline-link" href="https://aruskin.com/" target="_blank" rel="noreferrer" data-testid="aruskin-experience-link">Visit Aruskin.ai <span aria-hidden="true">↗</span></a>
           </article>
           <p class="section-footnote">My interests and practical experience also include B2B and B2C communication, client relationships, market analysis, and team coordination.</p>
         </div>
       </div>
     </section>
 
-    <section class="section section-dark" id="projects">
+    <section class="section section-dark" id="projects" data-section="projects">
       <div class="container">
         <div class="section-heading heading-row">
           <div><p class="eyebrow eyebrow-light">04 — SELECTED PROJECTS</p><h2>Work in<br><em>progress.</em></h2></div>
@@ -152,14 +152,14 @@
             <h3>Aruskin.ai</h3>
             <p>An AI-powered skincare platform designed to help people explore personalized skincare recommendations and routines.</p>
             <div class="project-tags"><span>AI</span><span>BeautyTech</span><span>Product</span><span>Entrepreneurship</span></div>
-            <a class="button button-light" href="https://aruskin.com/" target="_blank" rel="noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+            <a class="button button-light" href="https://aruskin.com/" target="_blank" rel="noreferrer" data-testid="aruskin-project-link">Explore project <span aria-hidden="true">↗</span></a>
           </div>
         </article>
         <p class="project-disclaimer">This portfolio is an independent personal project and is separate from Aruskin.ai.</p>
       </div>
     </section>
 
-    <section class="section" id="skills">
+    <section class="section" id="skills" data-section="skills">
       <div class="container two-column">
         <div class="section-heading"><p class="eyebrow">05 — SKILLS &amp; FOCUS</p><h2>Areas I’m<br><em>developing.</em></h2></div>
         <div class="section-body skills-grid">
@@ -171,7 +171,7 @@
       </div>
     </section>
 
-    <section class="section section-muted" id="interests">
+    <section class="section section-muted" id="interests" data-section="interests">
       <div class="container">
         <div class="section-heading"><p class="eyebrow">06 — BEYOND WORK</p><h2>Things that<br><em>inspire me.</em></h2></div>
         <div class="interest-grid">
@@ -182,13 +182,13 @@
       </div>
     </section>
 
-    <section class="section contact-section" id="contact">
+    <section class="section contact-section" id="contact" data-section="contact">
       <div class="container contact-inner">
         <p class="eyebrow">LET’S CONNECT</p>
         <h2>Have an idea?<br><em>Let’s talk.</em></h2>
         <p class="contact-copy">I’m always interested in learning, exchanging ideas, and connecting with people who build things.</p>
         <div class="contact-links">
-          <a href="https://github.com/Aiririri" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+          <a href="https://github.com/Aiririri" target="_blank" rel="noreferrer" data-testid="github-profile-link">GitHub <span>↗</span></a>
           <a href="https://aruskin.com/" target="_blank" rel="noreferrer">Aruskin.ai <span>↗</span></a>
         </div>
       </div>
