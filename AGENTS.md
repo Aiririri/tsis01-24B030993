@@ -6,10 +6,13 @@ This repository contains Amir Baiguzhinov's personal portfolio website for TSIS 
 ## Structure
 - `index.html` — semantic single-page portfolio content and navigation
 - `style.css` — visual design, responsive layouts, focus and reduced-motion styles
-- `script.js` — small progressive-enhancement interactions
-- `docs/` — requirements, backlog, ethics, design, testing and traceability
-- `diagrams/` — editable Mermaid diagram source
-- `tests/` — manual test cases and execution log template
+- `script.js` — mobile navigation and language-switching behavior
+- `src/` — synchronized website copy intended for hosting/submission
+- `docs/` — requirements, backlog, privacy, design, testing and traceability
+- `docs/diagrams/` — editable Mermaid diagram sources
+- `docs/evidence/` — genuine screenshots and test evidence
+- `ai/` — actual AI exchange records
+- `submission/` — final hand-in artifacts and demo/source notes
 
 ## Conventions
 - Use semantic HTML5 and UTF-8.
@@ -25,14 +28,14 @@ This repository contains Amir Baiguzhinov's personal portfolio website for TSIS 
 Open `index.html` in a browser, or run `python -m http.server 8000` and visit `http://localhost:8000`.
 
 ## Acceptance criteria
-See `docs/requirements.md` and `docs/traceability.md`. A requirement is not complete merely because it is documented. Record actual implementation and test evidence before marking it passed.
+See `docs/requirements.csv` and `docs/tests.csv`. A requirement is not complete merely because it is documented. Record actual implementation and test evidence before marking it passed.
 
 ## Change workflow
 1. Read relevant requirements and acceptance criteria.
 2. Make a focused change.
 3. Inspect the diff and check for fabricated content, broken links, accessibility regressions and responsive issues.
-4. Execute applicable tests and record actual results in `tests/test-log.md`.
+4. Execute applicable tests and record actual results in `docs/tests.csv`.
 5. Update traceability and documentation to match the verified state.
 
 ## Release constraints
-The TSIS brief requires InfinityFree hosting with a free InfinityFree subdomain and HTTPS. Do not claim deployment until the public URL has been opened and checked. Preserve the final Git commit identifier and launch evidence.
+The course brief should be checked for hosting and repository-template requirements. Do not claim deployment until the public URL has been opened and checked. Preserve the final Git commit identifier and launch evidence.
