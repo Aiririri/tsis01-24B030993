@@ -3,6 +3,9 @@
 ## Strategy
 Test inventory is in tests.csv. It covers language selection, navigation, content, responsive layout, accessibility, privacy, external links and deployment. Execute against a recorded commit and environment.
 
+## Static review snapshot — 2026-12-01
+A repository-level source review confirmed the main navigation anchors have matching section IDs, the mobile-menu Escape handler and focus restoration logic are present, the source contains three language dictionaries, the document title and `lang` attribute are updated by the language-switch function, the Aruskin.ai links use HTTPS with `target="_blank"` and `rel="noreferrer"`, and root website files have been synchronized with `src/`. These are source-inspection findings, not browser execution results. See tests.csv for the exact PASS and pending statuses.
+
 ## Manual environment
 Record date, tester, device/OS, browser/version, viewport and commit or deployed URL. Use 360px mobile, 768px tablet and 1440px desktop where available.
 
