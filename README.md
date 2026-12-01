@@ -5,7 +5,7 @@ A minimalist, responsive personal portfolio website created for the Software Eng
 **Live website:** https://amir-portfolio.great-site.net  
 **GitHub repository:** https://github.com/Aiririri/amir-baiguzhinov-portfolio  
 **Personal GitHub:** https://github.com/Aiririri  
-**Featured project:** Aruskin.ai (destination URL should be confirmed by the owner)
+**Featured project:** Aruskin.ai — https://aruskin.com
 
 ## About
 The website introduces Amir Baiguzhinov, a Computer Systems and Software student at Kazakhstan-British Technical University (KBTU) and Founder & CEO of Aruskin.ai. It presents education, experience, projects, areas of interest and languages.
