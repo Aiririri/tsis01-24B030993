@@ -1,6 +1,6 @@
 # T1 — Requirements
 
-Student: Amir Baiguzhinov | ID: 24B030993 | Group: Thursday 17:00
+Student: Amir Baiguzhinov | ID: 24B030993 | Group: Thu, 14-17
 
 ## Audience
 Primary: course instructor and assessors. Secondary: classmates, collaborators and visitors interested in the student's education, projects and interests.
