@@ -4,25 +4,28 @@ Student: Amir Baiguzhinov
 Student ID: 24B030993
 Group: Thursday 17:00
 
-Public HTTPS site:
-https://
-STATUS: Replace with confirmed public InfinityFree HTTPS URL.
+Public website:
+https://amir-portfolio.great-site.net
+The URL was supplied by the student. Verify that the deployed version matches the final repository commit before release.
 
 Working repository:
 https://github.com/Aiririri/amir-baiguzhinov-portfolio
-STATUS: Course-required repository name/template still pending.
+The guide requests the repository name tsis01-24B030993; no course template was provided.
+
+AI tool: ChatGPT
+AI project/share URL: not supplied.
 
 Release tag: v1.0 (create only after release verification)
 Final commit: pending
 Demo date and browser/device: pending
 
 Demo path:
-1. Open home and identify portfolio owner.
-2. Navigate to About and review languages.
-3. Switch KK, RU and EN and confirm page text and document language.
+1. Open the home page and identify the portfolio owner.
+2. Navigate to About and review language proficiency.
+3. Switch KK, RU and EN; check all content and document language.
 4. Review Education, Experience and Projects.
-5. Open Aruskin.ai external link.
-6. Use mobile menu and verify keyboard behavior.
+5. Open Aruskin.ai project links and verify the destination.
+6. Use the mobile menu and verify keyboard behavior.
 7. Review Interests and professional links.
 
-Known limitations: public URL and deployment evidence pending; course-template repository pending; test execution and external user feedback pending.
+Known limitations: live deployment must be checked against final source; repository naming is not yet aligned with the guide; test and AI evidence remain to be completed; final PDF and presentation files are pending.
