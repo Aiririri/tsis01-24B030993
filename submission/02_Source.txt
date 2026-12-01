@@ -13,6 +13,9 @@ https://github.com/Aiririri/amir-baiguzhinov-portfolio
 Repository naming:
 The course guide specifies tsis01-24B030993. No official course template was provided. This repository currently retains its existing name; rename or create a new repository only after confirming the preferred approach.
 
+Aruskin.ai project:
+https://aruskin.com
+
 Vibe coding platform:
 ChatGPT
 
