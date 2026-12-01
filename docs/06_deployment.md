@@ -21,5 +21,9 @@ The URL has been supplied by the student. A current browser check of the deploye
 - Final commit SHA and release tag.
 - Link/asset and browser-console check results.
 
+## Aruskin.ai project link
+
+Confirmed by the student: https://aruskin.com
+
 ## Current status
 The URL is recorded, but final deployment evidence and source-to-deployment parity are pending. Re-upload the final src/ after fixes and capture actual evidence.
