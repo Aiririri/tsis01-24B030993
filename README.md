@@ -26,7 +26,7 @@ Open `index.html` in a modern browser, or run `python -m http.server 8000` and o
 
 ## Repository structure
 - `index.html`, `style.css`, `script.js` — root website source
-- `src/` — submission/deployment copy of website files
+- `src/` — submission/deployment copy of website files; root HTML/JS/CSS are kept synchronized with this copy
 - `docs/` — requirements, design, privacy, testing, deployment and reflection
 - `docs/diagrams/` — editable diagram sources
 - `docs/evidence/` — genuine project evidence
