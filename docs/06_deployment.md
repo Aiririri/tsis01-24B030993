@@ -3,7 +3,7 @@
 ## Public URL
 Student-provided live website: https://amir-portfolio.great-site.net
 
-The URL has been supplied by the student. A current browser check of the deployed page and a comparison with the final repository commit are still required.
+The URL has been supplied by the student. An attempted external fetch during this review could not retrieve the host (network/DNS fetch failure), so the deployed page, HTTPS certificate and source-to-deployment parity remain unverified.
 
 ## Release procedure
 1. Confirm the required repository name and final source commit.
