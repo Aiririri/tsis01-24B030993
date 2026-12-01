@@ -1,6 +1,6 @@
 # Supervision checkpoints
 
-Student: Amir Baiguzhinov | Student ID: 24B030993 | Group: Thursday 17:00
+Student: Amir Baiguzhinov | Student ID: 24B030993 | Group: Thu, 14-17
 
 | Checkpoint | Focus | Status / evidence |
 |---|---|---|
